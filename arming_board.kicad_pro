@@ -266,7 +266,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1"
+      "sch_revision": "2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -695,7 +695,7 @@
         "uuid": "a8577761-41ea-4572-892c-e689011487d6"
       }
     ],
-    "used_designators": "IC2",
+    "used_designators": "#PWR17,J6,D20,IC2",
     "variants": []
   },
   "sheets": [
