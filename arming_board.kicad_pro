@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 1.0,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -695,7 +695,7 @@
         "uuid": "a8577761-41ea-4572-892c-e689011487d6"
       }
     ],
-    "used_designators": "#PWR17,J6,D20,IC2",
+    "used_designators": "D7-8,#PWR22,#PWR27,#PWR33-38,C3-6,R8-11,Q1,Q3",
     "variants": []
   },
   "sheets": [
