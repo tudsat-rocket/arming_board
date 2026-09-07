@@ -908,6 +908,158 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Fuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Fuse_0_1"
+				(rectangle
+					(start -0.762 -2.54)
+					(end 0.762 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1196,6 +1348,195 @@
 					(at 3.81 0 180)
 					(length 2.54)
 					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Bridged"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2951,6 +3292,16 @@
 		)
 		(uuid "ea9fe314-fa4b-4ae9-af79-ce3fce5e84a0")
 	)
+	(text "tau=22s"
+		(exclude_from_sim no)
+		(at 44.704 60.452 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0f10cf68-38fc-4df2-943e-aa8ded934988")
+	)
 	(text "Power Out"
 		(exclude_from_sim no)
 		(at 178.816 114.808 0)
@@ -3010,16 +3361,6 @@
 			)
 		)
 		(uuid "56866fb4-de24-4c48-a671-81755441de3e")
-	)
-	(text "input buffer, should suffice for ~30s with 4uA quiescence current"
-		(exclude_from_sim no)
-		(at 170.688 26.924 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "59a3ea89-e396-4b01-83c9-6f9dd6baf11e")
 	)
 	(text "short prot."
 		(exclude_from_sim no)
@@ -3081,9 +3422,9 @@
 		)
 		(uuid "d09c5a6b-9396-4f6b-96d0-5002d613bcd5")
 	)
-	(text "tau = 10ms"
+	(text "tau = 2.6ms"
 		(exclude_from_sim no)
-		(at 95.25 110.744 0)
+		(at 101.854 109.982 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3096,12 +3437,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "07d02e64-d387-4d47-865a-c986eea8fe2a")
-	)
-	(junction
-		(at 63.5 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0a10d3b7-03ba-4a6b-a38a-d5488f6dc22e")
 	)
 	(junction
 		(at 107.95 115.57)
@@ -3186,6 +3521,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5dd43dd9-820e-4239-aa4e-8b7a7a814637")
+	)
+	(junction
+		(at 63.5 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60183ff0-8b71-4e90-8aaa-2dcf3fd664b1")
 	)
 	(junction
 		(at 256.54 116.84)
@@ -3302,16 +3643,16 @@
 		(uuid "cc570004-5ae7-41e5-acaf-c176b3e6c11c")
 	)
 	(junction
+		(at 180.34 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e68e2522-da5e-4e50-958c-afc5d1d5b387")
+	)
+	(junction
 		(at 232.41 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea34e1e3-d8f1-45d8-bfdc-8c562c28be1b")
-	)
-	(junction
-		(at 180.34 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f7071019-3837-429a-9e8d-4c2bc47c8538")
 	)
 	(junction
 		(at 60.96 137.16)
@@ -3536,6 +3877,16 @@
 			(type default)
 		)
 		(uuid "23f146a2-8cbc-4215-95b6-34544f3634f9")
+	)
+	(wire
+		(pts
+			(xy 57.15 55.88) (xy 78.74 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2518cda6-1938-4bd4-836d-4df25a981f7b")
 	)
 	(wire
 		(pts
@@ -3769,16 +4120,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 38.1) (xy 63.5 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63e5c386-89b4-4cae-b134-f827b09b8bfe")
-	)
-	(wire
-		(pts
 			(xy 119.38 73.66) (xy 128.27 73.66)
 		)
 		(stroke
@@ -3836,16 +4177,6 @@
 			(type default)
 		)
 		(uuid "6b90d7d8-a674-454c-aa48-e8b271f4d2d0")
-	)
-	(wire
-		(pts
-			(xy 63.5 55.88) (xy 78.74 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a1241f1-105a-4a9e-bcfd-926bd23b7614")
 	)
 	(wire
 		(pts
@@ -3946,6 +4277,16 @@
 			(type default)
 		)
 		(uuid "8c53999d-9f67-4275-ba10-08f7d57bb063")
+	)
+	(wire
+		(pts
+			(xy 96.52 46.99) (xy 104.14 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ddc533a-8eb0-4179-a267-41531bfcf8e2")
 	)
 	(wire
 		(pts
@@ -4379,7 +4720,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 46.99) (xy 104.14 46.99)
+			(xy 83.82 46.99) (xy 86.36 46.99)
 		)
 		(stroke
 			(width 0)
@@ -6281,8 +6622,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
-			(at 119.38 119.38 90)
+		(property "Value" "120R"
+			(at 116.84 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6325,7 +6666,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C25079"
 			(at 113.538 120.142 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6638,8 +6979,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
-			(at 105.41 116.586 90)
+		(property "Value" "120R"
+			(at 102.87 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6682,7 +7023,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C25079"
 			(at 99.314 113.538 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6865,7 +7206,7 @@
 			)
 		)
 		(property "LCSC" "C25752"
-			(at 115.57 33.02 0)
+			(at 105.664 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7082,7 +7423,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "12k"
+		(property "Value" "1M"
 			(at 255.016 128.524 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7126,7 +7467,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25752"
+		(property "LCSC" "C26083"
 			(at 256.794 132.334 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7805,6 +8146,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Bridged")
+		(at 91.44 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "605fcdfa-2595-4298-9674-879a92055f5c")
+		(property "Reference" "JP1"
+			(at 91.694 44.704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SJ_Bridged"
+			(at 92.456 50.038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+			(at 91.44 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(at 91.44 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea808f4b-eed8-4a72-8ae3-ae2300150b1f")
+		)
+		(pin "2"
+			(uuid "2f0cb4b0-f4d0-4dad-9d86-2555dfbfe0f9")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+BATT")
 		(at 256.54 115.57 0)
 		(unit 1)
@@ -8039,6 +8459,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 63.5 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c62d675-33c3-4815-8145-28260ba10011")
+		(property "Reference" "C7"
+			(at 60.706 57.658 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 63.5 57.658 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 64.4652 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 63.5 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 63.5 61.722 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "c9c92b0e-b9d3-47aa-9fda-ac1dff38606f")
+		)
+		(pin "1"
+			(uuid "3c439deb-5441-412f-ba49-0c31ed05c609")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 119.38 69.85 0)
 		(mirror x)
@@ -8061,7 +8573,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "51k"
+		(property "Value" "12k"
 			(at 118.364 71.628 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8105,8 +8617,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25794"
-			(at 124.206 71.628 0)
+		(property "LCSC" "C25752"
+			(at 114.554 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8282,6 +8794,98 @@
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 59.69 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72f880d5-4a9c-4dc5-8159-e3b7675c9c74")
+		(property "Reference" "R12"
+			(at 55.626 58.674 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1M"
+			(at 55.626 61.214 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+			(at 55.372 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 57.15 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26083"
+			(at 52.324 63.754 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91fb0577-801d-4db2-aa0e-06f002ec6a0a")
+		)
+		(pin "2"
+			(uuid "2d73c1cb-2781-402b-89ac-62f115923f91")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -8621,6 +9225,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse")
+		(at 52.07 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "779239b9-19da-4be2-b29d-199da2b09fe7")
+		(property "Reference" "F1"
+			(at 51.816 110.744 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at 52.07 114.808 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 52.07 114.808 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 52.07 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C146248"
+			(at 52.07 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1c93d6d1-156f-4d84-b03f-a4abd7f4c51d")
+		)
+		(pin "1"
+			(uuid "9a6794c5-31ab-4c61-b4ae-ef80e67ed704")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 193.04 85.09 270)
 		(unit 1)
@@ -8720,7 +9414,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "22u"
 			(at 120.904 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8731,7 +9425,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 121.6152 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8764,7 +9458,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C45783"
 			(at 120.904 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8863,98 +9557,6 @@
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 52.07 113.03 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8b17c749-849b-45ac-b7b7-2ad59dcfc985")
-		(property "Reference" "R9"
-			(at 56.642 115.824 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100R"
-			(at 53.594 115.824 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 52.07 114.808 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 52.07 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C25076"
-			(at 52.324 110.744 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9cc85a96-8a2f-4cd8-bc04-91ccd58e9f5b")
-		)
-		(pin "2"
-			(uuid "76c2f97d-29bf-4ae2-a8b4-8cbcdfd3ee28")
-		)
-		(instances
-			(project "arming_board"
-				(path "/a8577761-41ea-4572-892c-e689011487d6"
-					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -9461,6 +10063,98 @@
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 180.34 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9dee54a6-b620-42ad-9ede-f4e6b650d80e")
+		(property "Reference" "C6"
+			(at 177.546 39.878 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 180.34 39.878 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 181.3052 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 180.34 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 180.34 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "43dde1fd-c517-4083-84f1-468d84cbd291")
+		)
+		(pin "1"
+			(uuid "2b516851-a9f7-4658-a2c0-71b1343b4f83")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -10713,6 +11407,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 63.5 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bfb677e6-7a71-41d6-9ef8-e38bf1553df0")
+		(property "Reference" "#PWR038"
+			(at 63.5 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 63.5 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 63.5 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6629983a-8948-4e3a-b61a-938a8b5f8201")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "PMOS_1")
 		(lib_id "Simulation_SPICE:PMOS")
 		(at 78.74 49.53 270)
@@ -10966,84 +11738,6 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 63.5 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c2913f5a-e21d-4e10-b5f4-befac3a06474")
-		(property "Reference" "#PWR038"
-			(at 63.5 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 63.5 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 63.5 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 63.5 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6f654ed-b46e-44f7-b72a-4bd08f8a06b3")
-		)
-		(instances
-			(project "arming_board"
-				(path "/a8577761-41ea-4572-892c-e689011487d6"
-					(reference "#PWR038")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
 		(at 222.25 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -11194,6 +11888,84 @@
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 57.15 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce38545f-cc4e-49b3-9dfa-6eb0fd5b03e4")
+		(property "Reference" "#PWR039"
+			(at 57.15 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 57.15 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 57.15 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0644edd3-d2f6-4d96-8cad-c66b5d9963b8")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -11370,8 +12142,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 180.34 41.91 0)
+		(lib_id "Device:D")
+		(at 63.5 43.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11379,31 +12151,19 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d3465155-58b6-47b6-a425-473e0764ee86")
-		(property "Reference" "C6"
-			(at 177.292 40.132 0)
+		(uuid "d50f012f-4f42-4a00-b5ca-9749f2ddb4aa")
+		(property "Reference" "D21"
+			(at 60.198 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10u"
-			(at 180.594 40.132 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 181.3052 45.72 0)
+		(property "Value" "D"
+			(at 67.31 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11413,8 +12173,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 180.34 41.91 0)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 63.5 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11424,8 +12184,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 180.34 41.91 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010230_MSKSEMI-1N4007WS_C7528872.pdf"
+			(at 63.5 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11435,27 +12195,37 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
-			(at 180.594 43.942 0)
+		(property "Description" "Independent Type 1A 1kV SOD-323 Diodes - General Purpose ROHS"
+			(at 63.5 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(pin "2"
-			(uuid "05a54e05-5384-454f-9407-14a5526cb1b2")
+		(property "LCSC" "C7528872"
+			(at 70.358 42.926 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "92484df0-d011-4af5-9ecc-1446fa6cb487")
+			(uuid "7e689ef3-534a-4b13-a1d7-910264006695")
+		)
+		(pin "2"
+			(uuid "30c17e81-8f86-4bb2-8e48-fc7f028973c2")
 		)
 		(instances
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
-					(reference "C6")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -11484,7 +12254,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "51k"
+		(property "Value" "12k"
 			(at 102.87 71.628 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11528,8 +12298,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C25794"
-			(at 108.966 71.374 0)
+		(property "LCSC" "C25752"
+			(at 99.06 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11889,7 +12659,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "22u"
 			(at 107.95 124.968 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11900,7 +12670,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 108.9152 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -11933,7 +12703,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C96446"
+		(property "LCSC" "C45783"
 			(at 107.95 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12121,98 +12891,6 @@
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 63.5 59.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "eebd8518-2341-4e77-bb6f-c933185a01e7")
-		(property "Reference" "C5"
-			(at 60.452 57.912 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1u"
-			(at 63.754 57.912 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 64.4652 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 63.5 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52923"
-			(at 63.754 61.722 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "2"
-			(uuid "5fc4b9de-65fc-457d-8ac2-164973a00ae6")
-		)
-		(pin "1"
-			(uuid "86b73a39-8ac0-491d-a436-97a31c1ac10c")
-		)
-		(instances
-			(project "arming_board"
-				(path "/a8577761-41ea-4572-892c-e689011487d6"
-					(reference "C5")
 					(unit 1)
 				)
 			)
