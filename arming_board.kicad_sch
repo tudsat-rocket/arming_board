@@ -3332,7 +3332,7 @@
 		)
 		(uuid "3ed8a859-d9ca-468f-bf65-5362aa19071e")
 	)
-	(text "Max Voltage: 20V"
+	(text "Max Voltage: 13V"
 		(exclude_from_sim no)
 		(at 143.764 40.132 0)
 		(effects
