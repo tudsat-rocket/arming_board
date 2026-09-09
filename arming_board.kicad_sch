@@ -3475,6 +3475,12 @@
 		(uuid "33dd63de-5054-4f1e-876f-13a74034e060")
 	)
 	(junction
+		(at 193.04 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "366f0399-c48a-481a-a277-7d567378db82")
+	)
+	(junction
 		(at 63.5 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3737,6 +3743,16 @@
 			(type default)
 		)
 		(uuid "05dfa7e0-af09-4cb4-9a12-6c76053022ce")
+	)
+	(wire
+		(pts
+			(xy 205.74 66.04) (xy 200.66 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09d92c24-03de-4d3b-b1b5-92519d50c6f8")
 	)
 	(wire
 		(pts
@@ -4380,13 +4396,23 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 60.96) (xy 193.04 68.58)
+			(xy 193.04 60.96) (xy 193.04 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9a27a8eb-6d7b-42fc-8118-06672ccde602")
+	)
+	(wire
+		(pts
+			(xy 193.04 66.04) (xy 193.04 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9af80aa8-1ed0-44fe-b533-bd1f225a26e5")
 	)
 	(wire
 		(pts
@@ -4807,6 +4833,16 @@
 			(type default)
 		)
 		(uuid "f2a61192-d492-499e-aa00-275e0df13e9e")
+	)
+	(wire
+		(pts
+			(xy 198.12 66.04) (xy 193.04 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f3c7a7-0d77-4f41-a94e-5ca0f2fe0890")
 	)
 	(wire
 		(pts
@@ -6271,6 +6307,30 @@
 			)
 		)
 	)
+	(global_label "latch_vcc"
+		(shape input)
+		(at 161.29 34.29 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "243ec329-fce3-4b74-9072-891143c80dbb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 161.29 22.4149 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "disarm_signal"
 		(shape input)
 		(at 123.19 118.11 0)
@@ -6292,6 +6352,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "latch_vcc"
+		(shape input)
+		(at 63.5 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9c24ce04-fac3-454f-a949-6bf99226c3f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.6249 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -7139,6 +7223,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 201.93 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2dac4e2c-2eed-466c-8791-8e7f1f29654e")
+		(property "Reference" "C8"
+			(at 200.406 67.056 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 200.66 65.024 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 205.74 65.0748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 210.82 64.516 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "435dcc4e-be74-4dce-bf07-99c011e364ff")
+		)
+		(pin "1"
+			(uuid "f38f31e6-2cab-4714-89c9-cf6ba4eb266b")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 110.49 36.83 0)
 		(mirror x)
@@ -7493,84 +7669,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VCC")
-		(at 161.29 26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f8b7757-5f36-4a39-a46b-ddee40131631")
-		(property "Reference" "#PWR02"
-			(at 161.29 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 161.29 21.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 161.29 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4a76fc94-a6c6-4dae-9ba3-5c9357ac46d8")
-		)
-		(instances
-			(project "arming_board"
-				(path "/a8577761-41ea-4572-892c-e689011487d6"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 44.45 147.32 270)
 		(unit 1)
@@ -7904,96 +8002,6 @@
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 161.29 30.48 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "543751d8-aee8-451d-8dad-dc8a5508193d")
-		(property "Reference" "D22"
-			(at 157.988 30.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "D"
-			(at 165.1 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 161.29 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010230_MSKSEMI-1N4007WS_C7528872.pdf"
-			(at 161.29 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Independent Type 1A 1kV SOD-323 Diodes - General Purpose ROHS"
-			(at 161.29 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C7528872"
-			(at 168.148 30.226 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "53760f50-028a-403a-b432-53e39467c121")
-		)
-		(pin "2"
-			(uuid "679fbb67-edf6-4f74-90da-904d321fe7fc")
-		)
-		(instances
-			(project "arming_board"
-				(path "/a8577761-41ea-4572-892c-e689011487d6"
-					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -8465,6 +8473,85 @@
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a841486-d997-4d1b-903c-2c4706d53be6")
+		(property "Reference" "#PWR014"
+			(at 207.01 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 66.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fdbcbfd-dd5a-475e-bfa5-43c99312070b")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -9323,7 +9410,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "779239b9-19da-4be2-b29d-199da2b09fe7")
 		(property "Reference" "F1"
 			(at 51.816 110.744 90)
@@ -9378,7 +9465,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C146248"
+		(property "LCSC" "C20981"
 			(at 52.07 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -12074,7 +12161,7 @@
 		(dnp no)
 		(uuid "d039fefc-c880-4872-a943-3bae6b5d2aa6")
 		(property "Reference" "R8"
-			(at 62.484 46.736 90)
+			(at 61.468 49.276 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12085,7 +12172,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 64.77 46.99 90)
+			(at 65.786 49.276 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12129,7 +12216,7 @@
 			)
 		)
 		(property "LCSC" "C11702"
-			(at 65.532 52.832 90)
+			(at 68.326 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
