@@ -7494,7 +7494,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 161.29 34.29 0)
+		(at 161.29 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7505,7 +7505,7 @@
 		(fields_autoplaced yes)
 		(uuid "3f8b7757-5f36-4a39-a46b-ddee40131631")
 		(property "Reference" "#PWR02"
-			(at 161.29 38.1 0)
+			(at 161.29 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7516,7 +7516,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 161.29 29.21 0)
+			(at 161.29 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7526,7 +7526,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 34.29 0)
+			(at 161.29 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7537,7 +7537,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 34.29 0)
+			(at 161.29 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7548,7 +7548,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 161.29 34.29 0)
+			(at 161.29 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7904,6 +7904,96 @@
 			(project "arming_board"
 				(path "/a8577761-41ea-4572-892c-e689011487d6"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 161.29 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "543751d8-aee8-451d-8dad-dc8a5508193d")
+		(property "Reference" "D22"
+			(at 157.988 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 165.1 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 161.29 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010230_MSKSEMI-1N4007WS_C7528872.pdf"
+			(at 161.29 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Independent Type 1A 1kV SOD-323 Diodes - General Purpose ROHS"
+			(at 161.29 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7528872"
+			(at 168.148 30.226 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53760f50-028a-403a-b432-53e39467c121")
+		)
+		(pin "2"
+			(uuid "679fbb67-edf6-4f74-90da-904d321fe7fc")
+		)
+		(instances
+			(project "arming_board"
+				(path "/a8577761-41ea-4572-892c-e689011487d6"
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -8822,7 +8912,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "10M"
 			(at 55.626 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8833,7 +8923,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 55.372 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -8866,7 +8956,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C26083"
+		(property "LCSC" "C7250"
 			(at 52.324 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
